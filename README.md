@@ -8,6 +8,15 @@
 - **Emulator:** `eSTEAMATiON v2.0 RC9 UPDATE 1`
 
 ---
+## Prerequisites (32-bit Libraries & Dependencies)
+
+Since Counter-Strike: Source v34 runs as a 32-bit binary, install the required 32-bit libraries and `screen` on **Debian & Ubuntu** (64-bit) before starting the server:
+
+```bash
+sudo dpkg --add-architecture i386
+sudo apt update
+sudo apt install -y libc6:i386 libstdc++6:i386 libgcc-s1:i386 zlib1g:i386 libncurses5:i386 screen
+```
 
 ## Quick Start
 1. Navigate to the server directory using `cd` (for example, `/home/css`):
