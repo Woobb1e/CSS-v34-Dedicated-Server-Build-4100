@@ -10,7 +10,7 @@
 ---
 ## Prerequisites (32-bit Libraries & Dependencies)
 
-Since Counter-Strike: Source v34 runs as a 32-bit binary, install the required 32-bit libraries and `screen` on **Debian & Ubuntu** (64-bit) before starting the server:
+Since Counter-Strike: Source v34 runs as a 32-bit binary, install the required 32-bit libraries and `screen` on **Debian & Ubuntu** (64-bit) before starting the server: *(for me I tried it on Ubuntu 3.8 LTS)**
 
 ```bash
 sudo dpkg --add-architecture i386
